@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", sans-serif;
+  --font-serif: "Playfair Display", serif; /* Clásico para títulos */
+
+  /* PALETA ROSAS & MAZA (Navy & Copper) */
+  --color-brand-dark: #0f172a; /* Slate 900 - Base oscura */
+  --color-brand-primary: #1e40af; /* Blue 800 - Azul Institucional */
+  
+  --color-accent: #b45309; /* Amber 700 - Tono Cobre/Bronce (Serio) */
+  --color-accent-light: #d97706; /* Amber 600 - Brillo */
+  
+  --color-bg-light: #f8fafc; /* Slate 50 */
+}

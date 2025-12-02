@@ -1,0 +1,115 @@
+---
+// src/components/Navbar.astro (Estudio Rosas & Maza)
+---
+
+<header class="fixed w-full z-50 font-sans shadow-xl">
+    
+    <div class="bg-brand-dark text-slate-300 text-[10px] tracking-widest uppercase py-2 border-b border-white/10 relative z-50">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            
+            <span class="flex items-center gap-2 font-bold text-white">
+                <span class="w-1.5 h-1.5 bg-accent rounded-full animate-pulse"></span>
+                Derecho de Familia & Sucesorio
+            </span>
+
+            <div class="hidden md:flex gap-8 opacity-90 font-medium">
+                <span class="cursor-default hover:text-white transition-colors">
+                    Lun a Vie, 9:00 - 18:00 hs
+                </span>
+                <a href="mailto:contacto@rosasymaza.com" class="hover:text-accent transition-colors flex items-center gap-2">
+                    contacto@rosasymaza.com
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bg-white/95 backdrop-blur-xl border-b border-slate-200 relative z-40">
+        <div class="container mx-auto px-6 h-24 flex justify-between items-center">
+            
+            <a href="#inicio" class="flex flex-col group z-50">
+                <span class="font-serif text-xl md:text-2xl tracking-wide font-black text-brand-dark group-hover:text-brand-primary transition-colors">
+                    ROSAS & MAZA
+                </span>
+                <span class="text-[9px] uppercase tracking-[0.3em] text-slate-500 group-hover:text-brand-primary transition-colors mt-0.5">
+                    Estudio Jurídico
+                </span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-10 text-xs font-bold text-brand-dark uppercase tracking-widest">
+                <a href="#inicio" class="hover:text-accent transition-colors">Inicio</a>
+                <a href="#sucesiones" class="hover:text-accent transition-colors">Sucesiones</a>
+                <a href="#familia" class="hover:text-accent transition-colors">Familia</a>
+                
+                <a href="https://wa.me/54911XXXXXXXX" target="_blank" class="bg-brand-dark text-white px-8 py-3 rounded-sm text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-brand-primary transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 border border-brand-dark hover:border-brand-primary">
+                    Pedir Turno
+                </a>
+            </div>
+
+            <button id="menu-toggle" class="lg:hidden text-brand-dark focus:outline-none w-10 h-10 relative flex flex-col justify-center items-center gap-1.5 group z-50">
+                <span id="line-1" class="w-6 h-0.5 bg-brand-dark rounded-full transition-all duration-300 ease-in-out transform origin-center"></span>
+                <span id="line-2" class="w-6 h-0.5 bg-brand-dark rounded-full transition-all duration-300 ease-in-out"></span>
+                <span id="line-3" class="w-6 h-0.5 bg-brand-dark rounded-full transition-all duration-300 ease-in-out transform origin-center"></span>
+            </button>
+
+            <div id="mobile-menu" class="absolute top-full left-0 w-full bg-white border-t border-slate-100 shadow-2xl overflow-hidden transition-all duration-500 ease-in-out max-h-0 opacity-0 z-40">
+                <div class="flex flex-col p-8 space-y-6 text-center">
+                    <a href="#inicio" class="mobile-link block text-sm font-bold uppercase tracking-widest text-brand-dark hover:text-accent py-3 border-b border-slate-50">Inicio</a>
+                    <a href="#sucesiones" class="mobile-link block text-sm font-bold uppercase tracking-widest text-brand-dark hover:text-accent py-3 border-b border-slate-50">Sucesiones</a>
+                    <a href="#familia" class="mobile-link block text-sm font-bold uppercase tracking-widest text-brand-dark hover:text-accent py-3 border-b border-slate-50">Familia</a>
+                    <a href="#contacto" class="mobile-link block text-sm font-bold uppercase tracking-widest text-brand-dark hover:text-accent py-3 border-b border-slate-50">Contacto</a>
+                    
+                    <div class="pt-4">
+                        <a href="https://wa.me/54911XXXXXXXX" class="block w-full bg-brand-dark text-white px-6 py-4 text-xs font-bold uppercase tracking-widest hover:bg-brand-primary transition-colors rounded-sm shadow-lg">
+                            WhatsApp Directo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<script>
+    const btn = document.getElementById('menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+    const line1 = document.getElementById('line-1');
+    const line2 = document.getElementById('line-2');
+    const line3 = document.getElementById('line-3');
+    const links = document.querySelectorAll('.mobile-link');
+
+    let isOpen = false;
+
+    function toggleMenu() {
+        // Chequeo de seguridad
+        if (!menu || !line1 || !line2 || !line3) return;
+
+        isOpen = !isOpen;
+        if (isOpen) {
+            // ABRIR
+            menu.classList.remove('max-h-0', 'opacity-0');
+            menu.classList.add('max-h-screen', 'opacity-100');
+            
+            // Animación Cruz
+            line1.classList.add('rotate-45', 'translate-y-[8px]');
+            line2.classList.add('opacity-0', 'translate-x-2');
+            line3.classList.add('-rotate-45', '-translate-y-[8px]');
+        } else {
+            // CERRAR
+            menu.classList.add('max-h-0', 'opacity-0');
+            menu.classList.remove('max-h-screen', 'opacity-100');
+
+            // Restaurar Hamburguesa
+            line1.classList.remove('rotate-45', 'translate-y-[8px]');
+            line2.classList.remove('opacity-0', 'translate-x-2');
+            line3.classList.remove('-rotate-45', '-translate-y-[8px]');
+        }
+    }
+
+    if (btn) btn.addEventListener('click', toggleMenu);
+    
+    // Cerrar menú al hacer clic en un enlace
+    links.forEach(link => link.addEventListener('click', () => {
+        if(isOpen) toggleMenu();
+    }));
+</script>

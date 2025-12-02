@@ -1,0 +1,372 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro'; // Usaremos el componente (adaptalo a azul)
+import FAQItem from '../components/FAQItem.astro';
+---
+
+<Layout title="Estudio Rosas & Maza | Sucesiones y Familia">
+    
+    <Navbar/>
+
+    <header id="inicio" class="relative pt-40 lg:pt-52 pb-24 bg-slate-50 overflow-hidden">
+        
+        <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-orange-100/40 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            
+            <div class="space-y-8 animate-fade-in-up order-2 md:order-1">
+                
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-white border border-slate-200 rounded-full shadow-sm">
+                    <span class="text-yellow-500 text-sm flex gap-0.5">★★★★★</span>
+                    <span class="text-xs font-bold text-slate-600 uppercase tracking-widest">
+                        5.0 en Google (16 Reseñas)
+                    </span>
+                </div>
+
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-slate-800 leading-tight">
+                    Defensa laboral con <br>
+                    <span class="text-accent italic">calidad humana.</span>
+                </h1>
+                
+                <p class="text-slate-600 text-lg leading-relaxed max-w-lg border-l-4 border-accent/30 pl-6">
+                    Somos el Estudio Rosas & Maza. Entendemos que detrás de un reclamo hay una historia y una familia. Lo defendemos con honestidad, firmeza y el compromiso de estar siempre cerca.
+                </p>
+
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="https://wa.me/54911XXXXXXXX" class="bg-brand-dark text-white px-8 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-slate-800 transition-all shadow-xl shadow-slate-900/10 hover:-translate-y-1 flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                        Hablar por WhatsApp
+                    </a>
+                    <a href="#sobre-mi" class="flex items-center gap-2 px-8 py-4 rounded-full border border-slate-300 text-slate-600 font-bold uppercase tracking-widest text-xs hover:bg-white hover:border-brand-dark hover:text-brand-dark transition-all">
+                        Conócenos
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative h-[450px] md:h-[550px] order-1 md:order-2">
+                
+                <div class="absolute inset-0 bg-gradient-to-tr from-slate-200 to-orange-50 rounded-[2rem] rotate-3 transform scale-95 -z-10"></div>
+                
+                <div class="relative h-full w-full rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-white group">
+                     <img 
+                        src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1522&auto=format&fit=crop" 
+                        alt="Dra. María Laura Cassella" 
+                        class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-1000"
+                    />
+                    
+                    <div class="absolute bottom-8 left-8 right-8 md:right-auto bg-white/95 backdrop-blur-md p-5 rounded-xl shadow-lg border-l-4 border-accent max-w-[260px]">
+                        <div class="flex text-accent text-xs mb-2">★★★★★</div>
+                        <p class="text-slate-800 font-serif italic text-sm leading-relaxed">
+                            "Excelente profesional y mejor persona. Me explicó todo con una paciencia infinita."
+                        </p>
+                        <p class="text-[10px] text-slate-400 mt-2 font-bold uppercase tracking-wider">— Reseña de Cliente</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <section id="areas" class="py-24 bg-slate-50 relative">
+        
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none opacity-[0.03]">
+             <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#0f172a" d="M44.7,-76.4C58.9,-69.2,71.8,-59.1,81.6,-46.6C91.4,-34.1,98.1,-19.2,95.8,-4.9C93.5,9.3,82.2,22.9,71.6,34.6C61,46.3,51.1,56.1,39.7,63.6C28.3,71.1,15.4,76.3,1.7,73.4C-12,70.5,-26.5,59.5,-39.2,49.7C-51.9,39.9,-62.8,31.3,-70.2,19.8C-77.6,8.3,-81.5,-6.1,-76.7,-18.5C-71.9,-30.9,-58.4,-41.3,-45.6,-49.2C-32.8,-57.1,-20.7,-62.5,-7.8,-61.1C5.1,-59.8,17.9,-51.7,30.5,-83.6L44.7,-76.4Z" transform="translate(100 100)" />
+             </svg>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            
+            <div class="text-center mb-20">
+                <span class="text-accent font-bold tracking-[0.2em] text-xs uppercase mb-3 block">
+                    Nuestra Expertise
+                </span>
+                <h2 class="text-3xl md:text-5xl font-serif text-brand-dark font-bold mb-6">
+                    Soluciones para su <br> <span class="italic text-brand-primary">patrimonio y familia.</span>
+                </h2>
+                <p class="text-slate-600 text-lg max-w-2xl mx-auto font-light">
+                    Abordamos cada caso con la sensibilidad que requiere la familia y la precisión técnica que exige el patrimonio.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                
+                <div class="group bg-white p-10 rounded-sm shadow-sm border-t-4 border-brand-dark hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 relative">
+                    <div class="w-16 h-16 bg-slate-50 rounded-full flex items-center justify-center mb-8 group-hover:bg-brand-dark group-hover:text-white transition-colors text-brand-dark">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/></svg>
+                    </div>
+                    
+                    <h3 class="text-2xl font-serif font-bold text-brand-dark mb-4">Derecho Sucesorio</h3>
+                    <p class="text-slate-500 text-sm mb-8 leading-relaxed">
+                        Gestionamos la transmisión de bienes con celeridad, evitando conflictos futuros y asegurando la paz familiar.
+                    </p>
+                    
+                    <ul class="space-y-4 text-slate-700 text-sm border-t border-slate-100 pt-8">
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent font-bold text-lg">•</span> Inicio de Sucesión Ab-Intestato
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent font-bold text-lg">•</span> Sucesiones Testamentarias
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent font-bold text-lg">•</span> Redacción de Testamentos
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent font-bold text-lg">•</span> Declaratoria de Herederos
+                        </li>
+                    </ul>
+
+                    <div class="mt-10">
+                        <a href="https://wa.me/54911XXXXXXXX" class="inline-flex items-center gap-2 text-brand-dark font-bold text-xs uppercase tracking-[0.15em] border-b-2 border-transparent hover:border-accent hover:text-accent transition-all pb-1">
+                            Consultar Trámite
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="group bg-white p-10 rounded-sm shadow-sm border-t-4 border-accent hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 relative">
+                    <div class="w-16 h-16 bg-orange-50 rounded-full flex items-center justify-center mb-8 group-hover:bg-accent group-hover:text-white transition-colors text-accent">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    </div>
+                    
+                    <h3 class="text-2xl font-serif font-bold text-brand-dark mb-4">Derecho de Familia</h3>
+                    <p class="text-slate-500 text-sm mb-8 leading-relaxed">
+                        Resolución de conflictos familiares priorizando el bienestar de los hijos y la protección de los derechos.
+                    </p>
+                    
+                    <ul class="space-y-4 text-slate-700 text-sm border-t border-slate-100 pt-8">
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent font-bold text-lg">•</span> Divorcios y Convenios
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent font-bold text-lg">•</span> Cuota Alimentaria
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent font-bold text-lg">•</span> Régimen de Comunicación
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent font-bold text-lg">•</span> Violencia Familiar
+                        </li>
+                    </ul>
+
+                    <div class="mt-10">
+                        <a href="https://wa.me/54911XXXXXXXX" class="inline-flex items-center gap-2 text-brand-dark font-bold text-xs uppercase tracking-[0.15em] border-b-2 border-transparent hover:border-accent hover:text-accent transition-all pb-1">
+                            Asesorarme
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            
+            <div class="text-center mb-20">
+                <span class="text-accent font-bold tracking-[0.2em] text-xs uppercase mb-3 block">
+                    Cómo Trabajamos
+                </span>
+                <h2 class="text-3xl md:text-4xl font-serif text-brand-dark font-bold mb-4">
+                    Un proceso ordenado <br> para su tranquilidad.
+                </h2>
+                <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                    Transformamos la complejidad legal en pasos simples y transparentes.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12 relative">
+                
+                <div class="hidden md:block absolute top-8 left-0 w-full h-0.5 bg-slate-100 -z-10"></div>
+
+                <div class="relative group text-center">
+                    <div class="w-16 h-16 mx-auto bg-white border-2 border-slate-200 rounded-full flex items-center justify-center text-2xl shadow-sm mb-6 group-hover:border-accent group-hover:scale-110 transition-all duration-500 z-10">
+                        <span class="font-serif font-bold text-slate-400 group-hover:text-accent transition-colors">1</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Diagnóstico</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed px-4">
+                        Analizamos la situación familiar o patrimonial en una primera entrevista. Revisamos documentación y definimos la viabilidad del caso.
+                    </p>
+                </div>
+
+                <div class="relative group text-center">
+                    <div class="w-16 h-16 mx-auto bg-white border-2 border-slate-200 rounded-full flex items-center justify-center text-2xl shadow-sm mb-6 group-hover:border-accent group-hover:scale-110 transition-all duration-500 z-10">
+                        <span class="font-serif font-bold text-slate-400 group-hover:text-accent transition-colors">2</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Estrategia</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed px-4">
+                        Diseñamos la hoja de ruta legal. Priorizamos siempre los acuerdos extrajudiciales para ahorrar tiempo y costos emocionales.
+                    </p>
+                </div>
+
+                <div class="relative group text-center">
+                    <div class="w-16 h-16 mx-auto bg-white border-2 border-slate-200 rounded-full flex items-center justify-center text-2xl shadow-sm mb-6 group-hover:border-accent group-hover:scale-110 transition-all duration-500 z-10">
+                        <span class="font-serif font-bold text-slate-400 group-hover:text-accent transition-colors">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Resolución</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed px-4">
+                        Ejecutamos el plan hasta obtener la sentencia de divorcio, la declaratoria de herederos o la inscripción de los bienes a su nombre.
+                    </p>
+                </div>
+
+            </div>
+            
+            <div class="mt-20 text-center border-t border-slate-100 pt-10">
+                <p class="font-serif italic text-xl text-brand-dark/80">
+                    "El orden jurídico trae paz familiar."
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-24 bg-white border-t border-slate-100 relative">
+        <div class="container mx-auto px-6 max-w-6xl">
+            
+            <div class="text-center mb-16">
+                <span class="text-accent font-bold tracking-[0.2em] text-xs uppercase mb-3 block">
+                    Dudas Comunes
+                </span>
+                <h2 class="text-3xl md:text-4xl font-serif text-brand-dark font-bold mb-4">
+                    Claridad para momentos importantes.
+                </h2>
+                <p class="text-slate-500 text-lg">
+                    Respondemos las inquietudes más frecuentes sobre procesos sucesorios y familiares.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4 mb-6 pb-2 border-b border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-accent">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                        </div>
+                        <h3 class="font-serif font-bold text-brand-dark text-xl">Sucesiones</h3>
+                    </div>
+
+                    <FAQItem 
+                        title="¿Qué documentación necesito para iniciar?" 
+                        answer="Para iniciar la sucesión se requieren las partidas de defunción, nacimiento y matrimonio que acrediten el vínculo con el causante, y los títulos de propiedad de los bienes. Si le falta alguna partida, nosotros nos encargamos de solicitarla." 
+                    />
+                    
+                    <FAQItem 
+                        title="¿Es necesario que todos los herederos estén de acuerdo?" 
+                        answer="No es obligatorio para iniciar el trámite, cualquier heredero puede iniciarlo. Sin embargo, para la venta de los bienes sí se requiere unanimidad o autorización judicial. Trabajamos para lograr acuerdos y evitar litigios costosos." 
+                    />
+
+                    <FAQItem 
+                        title="¿Cuánto tiempo demora una sucesión?" 
+                        answer="En la Provincia de Buenos Aires y CABA, una sucesión sin conflictos puede obtener la Declaratoria de Herederos en aproximadamente 3 a 5 meses. La inscripción de los bienes depende luego de la voluntad de los herederos." 
+                    />
+                </div>
+
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4 mb-6 pb-2 border-b border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-accent">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                        </div>
+                        <h3 class="font-serif font-bold text-brand-dark text-xl">Familia y Divorcios</h3>
+                    </div>
+
+                    <FAQItem 
+                        title="¿Cuánto tarda un divorcio hoy en día?" 
+                        answer="Con el nuevo Código Civil, los divorcios son más rápidos. Si es de común acuerdo (presentación conjunta), puede resolverse en pocos meses. No es necesario demostrar 'causa' o culpa, basta con la voluntad de uno de los cónyuges." 
+                    />
+
+                    <FAQItem 
+                        title="¿Cómo se fija la Cuota Alimentaria?" 
+                        answer="Se determina en base a las necesidades del hijo/a y la capacidad económica del progenitor. Incluye no solo alimentos, sino también educación, salud, vivienda y esparcimiento. Buscamos siempre un acuerdo justo extrajudicial primero." 
+                    />
+
+                    <FAQItem 
+                        title="¿Qué pasa con el Régimen de Comunicación?" 
+                        answer="El derecho es del niño a mantener vínculo con ambos padres. Establecemos regímenes de comunicación amplios y flexibles, siempre priorizando el interés superior del menor y la organización familiar." 
+                    />
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="bg-brand-dark text-slate-300 border-t-4 border-accent font-sans text-sm relative overflow-hidden">
+        
+        <div class="absolute top-0 right-0 w-96 h-96 bg-accent/10 rounded-full blur-[100px] pointer-events-none -translate-y-1/2 translate-x-1/2"></div>
+
+        <div class="container mx-auto px-6 py-16 relative z-10">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                
+                <div class="space-y-5">
+                    <div>
+                        <h3 class="font-serif text-2xl text-white font-black tracking-wide">ROSAS & MAZA</h3>
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-accent font-bold mt-1">Abogadas de Familia</p>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed text-sm border-l-2 border-brand-primary pl-4">
+                        Protegemos los vínculos y el patrimonio familiar. Asesoramiento jurídico con calidez humana y estrategia legal.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-white font-bold text-lg mb-6 border-b border-brand-primary pb-2 inline-block">
+                        Sucesiones
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a href="#sucesiones" class="hover:text-accent transition-colors block hover:translate-x-1 duration-300">› Inicio Ab-Intestato</a></li>
+                        <li><a href="#sucesiones" class="hover:text-accent transition-colors block hover:translate-x-1 duration-300">› Sucesiones Testamentarias</a></li>
+                        <li><a href="#sucesiones" class="hover:text-accent transition-colors block hover:translate-x-1 duration-300">› Redacción de Testamentos</a></li>
+                        <li><a href="#sucesiones" class="hover:text-accent transition-colors block hover:translate-x-1 duration-300">› Inscripción de Bienes</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-white font-bold text-lg mb-6 border-b border-brand-primary pb-2 inline-block">
+                        Familia
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a href="#familia" class="hover:text-accent transition-colors block hover:translate-x-1 duration-300">› Divorcios y Convenios</a></li>
+                        <li><a href="#familia" class="hover:text-accent transition-colors block hover:translate-x-1 duration-300">› Cuota Alimentaria</a></li>
+                        <li><a href="#familia" class="hover:text-accent transition-colors block hover:translate-x-1 duration-300">› Régimen de Comunicación</a></li>
+                        <li><a href="#familia" class="hover:text-accent transition-colors block hover:translate-x-1 duration-300">› Violencia Familiar</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-white font-bold text-lg mb-6 border-b border-brand-primary pb-2 inline-block">
+                        Atención
+                    </h4>
+                    <ul class="space-y-5">
+                        <li>
+                            <span class="text-xs uppercase tracking-widest text-accent font-bold block mb-1">Solicitar Turno</span>
+                            <a href="https://wa.me/54911XXXXXXXX" class="text-xl text-white font-black hover:text-accent transition-colors tracking-wide block">
+                                11 XXXX-XXXX
+                            </a>
+                        </li>
+                        <li>
+                            <span class="text-xs uppercase tracking-widest text-accent font-bold block mb-1">Estudio</span>
+                            <span class="block text-slate-300">Calle Falsa 123, Oficina 4</span>
+                            <span class="text-slate-500 text-xs uppercase">Zona Tribunales</span>
+                        </li>
+                        <li>
+                            <a href="mailto:consultas@rosasymaza.com" class="hover:text-white transition-colors border-b border-slate-700 pb-0.5 text-sm">
+                                consultas@rosasymaza.com
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 mt-12 flex flex-col md:flex-row justify-between text-[10px] text-slate-500 uppercase tracking-widest">
+                <p>&copy; 2025 Estudio Rosas & Maza. Todos los derechos reservados.</p>
+                <div class="flex gap-6 mt-2 md:mt-0">
+                    <span>Matrícula Profesional</span>
+                    <span class="text-slate-700">|</span>
+                    <span>C.P.A.C.F.</span>
+                    <span class="text-slate-700">|</span>
+                    <span>Provincia Bs. As.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</Layout>
